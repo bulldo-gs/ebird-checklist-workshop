@@ -1,0 +1,7 @@
+SAMPLING EVENT IDENTIFIER	GROUP IDENTIFIER	OBSERVER ID	ALL SPECIES REPORTED	SCIENTIFIC NAME	COMMON NAME	OBSERVATION COUNT
+LAB-A		obs-A	1	Turdus migratorius	American Robin	X
+LAB-B1	LAB-G	obs-B1	1	Turdus migratorius	American Robin	3
+LAB-B2	LAB-G	obs-B2	1	Turdus migratorius	American Robin	3
+LAB-C		obs-C	1	Cyanocitta cristata	Blue Jay	1
+LAB-D		obs-D	0	Cyanocitta cristata	Blue Jay	1
+LAB-E		obs-E	0	Turdus migratorius	American Robin	2

@@ -1,0 +1,6 @@
+"checklist","complete","focal_record","interpretation","abundance"
+"LAB-A",TRUE,"X","Observed, count unknown",
+"LAB-C",TRUE,"0","Not detected on complete list",0
+"LAB-D",FALSE,,"Unknown on incomplete list",
+"LAB-E",FALSE,"2","Counted",2
+"LAB-G",TRUE,"3","Counted",3
